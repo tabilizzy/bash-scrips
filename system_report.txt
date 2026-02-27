@@ -1,0 +1,25 @@
+This is the disk uasge
+  **************************** 
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.6G  2.5M  1.6G   1% /run
+/dev/nvme0n1p6  335G   17G  301G   6% /
+tmpfs           7.7G  192M  7.5G   3% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+efivarfs        246K  163K   79K  68% /sys/firmware/efi/efivars
+/dev/nvme0n1p1   96M   38M   59M  40% /boot/efi
+tmpfs           1.6G  2.6M  1.6G   1% /run/user/1000
+/dev/nvme0n1p3  588G  321G  268G  55% /media/lizzy/3822CE3122CDF3C2
+**********************
+  This is the memory usage
+  ***************************
+               total        used        free      shared  buff/cache   available
+Mem:        16025520     6933920     4935064     1227572     4902728     9091600
+Swap:        4194300           0     4194300
+**********************
+  This is the CPU load
+  ***************************
+ 17:38:18 up  9:05,  1 user,  load average: 0.22, 0.25, 0.35
+**********************
+ This is the uptime
+ ***************************
+up 9 hours, 5 minutes
